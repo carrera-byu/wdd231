@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre a Câmara | Câmara de Comércio de São Paulo</title>
+    <meta name="description"
+        content="Conheça a área da Câmara de Comércio de São Paulo e 8 lugares que atraem membros e visitantes.">
+    <meta name="author" content="Carrera">
+    <link rel="icon" href="imagens/favicon.ico">
+    <link rel="stylesheet" href="estilos/associacao.css">
+    <link rel="stylesheet" href="estilos/telas-pequenas.css">
+    <link rel="stylesheet" href="estilos/telas-maiores.css">
+    <link rel="stylesheet" href="estilos/telas-grandes.css">
+    <script src="scripts/sobre.mjs" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="Logo da Câmara de Comércio de São Paulo" width="60" height="60">
+        <div>
+            <h1>Câmara de Comércio</h1>
+            <p>São Paulo - SP</p>
+        </div>
+        <button id="menu" aria-label="Abrir menu de navegação">&#9776;</button>
+    </header>
+
+    <nav id="nav-principal">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html" aria-current="page" class="ativo">Descobrir</a></li>
+            <li><a href="diretorio.html">Diretório</a></li>
+            <li><a href="associacao.html">Junte-se</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Sobre a Nossa Região</h1>
+        <div id="visit-message"></div>
+
+        <section class="sobre-intro">
+            <h2>São Paulo, SP</h2>
+            <figure>
+                <img src="imagens/hero.jpg" alt="Vista da cidade de São Paulo" loading="lazy" width="800" height="400">
+                <figcaption>Centro da cidade de São Paulo</figcaption>
+            </figure>
+            <p>São Paulo é a maior cidade do Brasil, com mais de 12 milhões de habitantes. É o principal centro
+                financeiro, cultural e gastronômico do país, com uma diversidade que atrai empresas, turistas e novos
+                membros para a Câmara de Comércio.</p>
+            <p>Localizada no sudeste do Brasil, a cidade oferece infraestrutura completa, transporte, museus, parques e
+                uma vida cultural intensa durante todo o ano.</p>
+        </section>
+
+        <section>
+            <h2>Dados da Região</h2>
+            <ul>
+                <li><strong>População:</strong> 12,3 milhões de habitantes</li>
+                <li><strong>Fundação:</strong> 25 de janeiro de 1554</li>
+                <li><strong>Clima:</strong> Tropical de altitude, média de 19°C</li>
+                <li><strong>Idioma:</strong> Português</li>
+            </ul>
+        </section>
+
+        <h2>8 Lugares Imperdíveis</h2>
+        <div id="locais-grid"></div>
+    </main>
+
+    <footer>
+        <div>
+            <h3>Câmara de Comércio de São Paulo</h3>
+            <p>R. da Cantareira, 306 - Centro</p>
+            <p>São Paulo - SP, 01024-000</p>
+            <p>contato@camarasp.com.br</p>
+            <p>(11) 99999-9999</p>
+        </div>
+        <div>
+            <p>&copy; <span id="ano-atual"></span> Câmara de Comércio de São Paulo</p>
+            <p>Última modificação: <span id="ultima-modificacao"></span></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('ano-atual').textContent = new Date().getFullYear();
+        document.getElementById('ultima-modificacao').textContent = document.lastModified;
+        const btnMenu = document.getElementById('menu');
+        const nav = document.getElementById('nav-principal');
+        btnMenu.addEventListener('click', () => {
+            nav.classList.toggle('aberto');
+            btnMenu.textContent = nav.classList.contains('aberto') ? '✕' : '☰';
+        });
+    </script>
+</body>
+
+</html>

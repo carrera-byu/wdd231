@@ -1,0 +1,10 @@
+export const locais = [
+    { nome: "Mercado Municipal de São Paulo", endereco: "R. da Cantareira, 306 - Centro, São Paulo - SP", descricao: "Famoso Mercadão com sanduíche de mortadela e arquitetura histórica de 1933.", imagem: "imagens/mercado.jpg", alt: "Interior do Mercado Municipal de São Paulo" },
+    { nome: "Avenida Paulista", endereco: "Av. Paulista, s/n - Bela Vista, São Paulo - SP", descricao: "Principal centro financeiro e cultural da cidade, com museus e feiras.", imagem: "imagens/paulista.jpg", alt: "Avenida Paulista com prédios" },
+    { nome: "Parque Ibirapuera", endereco: "Av. Pedro Álvares Cabral, s/n - Vila Mariana, São Paulo - SP", descricao: "Parque mais famoso da cidade, ideal para lazer, esportes e eventos.", imagem: "imagens/ibirapuera.jpg", alt: "Lago do Parque Ibirapuera" },
+    { nome: "MASP", endereco: "Av. Paulista, 1578 - Bela Vista, São Paulo - SP", descricao: "Museu de Arte de São Paulo, com o vão livre icônico.", imagem: "imagens/masp.jpg", alt: "Prédio do MASP na Avenida Paulista" },
+    { nome: "Catedral da Sé", endereco: "Praça da Sé, s/n - Sé, São Paulo - SP", descricao: "Marco zero da cidade e uma das maiores catedrais neogóticas do mundo.", imagem: "imagens/se.jpg", alt: "Fachada da Catedral da Sé" },
+    { nome: "Vila Madalena", endereco: "R. Girassol, s/n - Vila Madalena, São Paulo - SP", descricao: "Bairro boêmio conhecido pelo Beco do Batman e grafites.", imagem: "imagens/vila-madalena.jpg", alt: "Grafites no Beco do Batman" },
+    { nome: "Theatro Municipal", endereco: "Praça Ramos de Azevedo, s/n - Centro, São Paulo - SP", descricao: "Palco histórico de óperas e concertos desde 1911.", imagem: "imagens/theatro.jpg", alt: "Fachada do Theatro Municipal" },
+    { nome: "Bairro da Liberdade", endereco: "R. Galvão Bueno, s/n - Liberdade, São Paulo - SP", descricao: "Maior bairro japonês fora do Japão, com feiras e culinária oriental.", imagem: "imagens/liberdade.jpg", alt: "Rua da Liberdade com lanternas" }
+];

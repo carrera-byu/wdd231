@@ -31,6 +31,7 @@ header {
     border: none;
     color: #fff;
     cursor: pointer;
+    z-index: 1001;
 }
 
 /* Menu mobile - escondido até clicar */
@@ -40,8 +41,24 @@ nav {
     color: #fff;
 }
 
-nav.aberto {
+/* CORREGIDO: acepta aberto Y open, los dos que usa tu JS */
+nav.aberto,
+nav.open {
     display: block;
+}
+
+/* CORREGIDO: quita los puntos y el espacio del ul */
+nav ul,
+#nav-principal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+nav li {
+    list-style: none;
 }
 
 nav a {
@@ -52,7 +69,8 @@ nav a {
     text-align: center;
 }
 
-nav a.ativo {
+nav a.ativo,
+nav a.active {
     background: #FFD100;
     color: #111;
     font-weight: 700;
@@ -120,4 +138,19 @@ footer {
     color: #fff;
     text-align: center;
     padding: 1.5rem;
+}
+
+#locais-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
 }
