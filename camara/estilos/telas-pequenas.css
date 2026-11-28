@@ -6,7 +6,7 @@
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto', Arial, sans-serif;
     overflow-x: hidden;
 }
 
@@ -22,6 +22,18 @@ header {
     padding: 1rem;
     background: #111;
     color: #fff;
+}
+
+.site-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.2;
+}
+
+header div p:last-child {
+    margin: 0;
+    font-size: 0.95rem;
 }
 
 #menu {

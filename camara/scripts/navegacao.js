@@ -29,4 +29,4 @@ if (menuBtn && nav) {
 }
 
 if (yearSpan) yearSpan.textContent = new Date().getFullYear();
-if (lastMod) lastMod.textContent = `Última modificação: ${document.lastModified}`;
+if (lastMod) lastMod.textContent = document.lastModified;

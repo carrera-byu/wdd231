@@ -8,19 +8,28 @@
     <meta name="description"
         content="Conheça a área da Câmara de Comércio de São Paulo e 8 lugares que atraem membros e visitantes.">
     <meta name="author" content="Carrera">
+    <meta property="og:title" content="Sobre a Câmara | Câmara de Comércio de São Paulo">
+    <meta property="og:description"
+        content="Conheça a área da Câmara de Comércio de São Paulo e 8 lugares que atraem membros e visitantes.">
+    <meta property="og:image" content="https://carrera-byu.github.io/wdd231/camara/imagens/hero.jpg">
+    <meta property="og:url" content="https://carrera-byu.github.io/wdd231/camara/sobre.html">
     <link rel="icon" href="imagens/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="estilos/associacao.css">
     <link rel="stylesheet" href="estilos/telas-pequenas.css">
     <link rel="stylesheet" href="estilos/telas-maiores.css">
     <link rel="stylesheet" href="estilos/telas-grandes.css">
     <script src="scripts/sobre.mjs" type="module"></script>
+    <script src="scripts/navegacao.js" defer></script>
 </head>
 
 <body>
     <header>
         <img src="imagens/logo.png" alt="Logo da Câmara de Comércio de São Paulo" width="60" height="60">
         <div>
-            <h1>Câmara de Comércio</h1>
+            <p class="site-title">Câmara de Comércio</p>
             <p>São Paulo - SP</p>
         </div>
         <button id="menu" aria-label="Abrir menu de navegação">&#9776;</button>
@@ -80,16 +89,6 @@
         </div>
     </footer>
 
-    <script>
-        document.getElementById('ano-atual').textContent = new Date().getFullYear();
-        document.getElementById('ultima-modificacao').textContent = document.lastModified;
-        const btnMenu = document.getElementById('menu');
-        const nav = document.getElementById('nav-principal');
-        btnMenu.addEventListener('click', () => {
-            nav.classList.toggle('aberto');
-            btnMenu.textContent = nav.classList.contains('aberto') ? '✕' : '☰';
-        });
-    </script>
 </body>
 
 </html>
