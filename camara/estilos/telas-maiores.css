@@ -12,6 +12,29 @@
         display: inline-block;
     }
 
+    #nav-principal ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    #nav-principal li {
+        width: auto;
+    }
+
+    #nav-principal a {
+        width: auto;
+        padding: 0.8rem 1.5rem;
+    }
+
+    #locais-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "card1 card2"
+            "card3 card4"
+            "card5 card6"
+            "card7 card8";
+    }
+
     /* ===== DIRETÓRIO ===== */
     #membros {
         display: grid;
@@ -136,34 +159,10 @@
     margin: 0 auto;
 }
 
-/* Pet Shop - que se vea el perro COMPLETO dentro del cuadro */
 .member-card img[src*="pet"] {
     object-fit: contain;
     object-position: center;
     background: #fbc6d1;
-}
-
-#nav-principal ul {
-    flex-direction: row;
-    justify-content: center;
-}
-
-#nav-principal li {
-    width: auto;
-}
-
-#nav-principal a {
-    width: auto;
-    padding: 0.8rem 1.5rem;
-}
-
-#locais-grid {
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-        "card1 card2"
-        "card3 card4"
-        "card5 card6"
-        "card7 card8";
 }
 
 .card img {
