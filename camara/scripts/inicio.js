@@ -49,7 +49,7 @@ async function carregarDestaques() {
             return;
         }
 
-        // Elige 3 al azar
+
         const escolhidos = filtrados.sort(() => 0.5 - Math.random()).slice(0, 3);
 
 
