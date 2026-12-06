@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "nome": "Parque Ibirapuera",
+        "regiao": "Zona Sul",
+        "area": "158 hectares",
+        "avaliacao": 4.9,
+        "atividades": [
+            "Corrida",
+            "Bike",
+            "Museus"
+        ],
+        "descricao": "O parque mais famoso de São Paulo, com museus, lagos e áreas para esporte.",
+        "imagem": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&fit=crop"
+    },
+    {
+        "id": 2,
+        "nome": "Parque Villa-Lobos",
+        "regiao": "Zona Oeste",
+        "area": "732 mil m²",
+        "avaliacao": 4.8,
+        "atividades": [
+            "Bike",
+            "Skate",
+            "Piquenique"
+        ],
+        "descricao": "Grande área verde com ciclovia, quadras e espaço para piquenique.",
+        "imagem": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&fit=crop"
+    },
+    {
+        "id": 3,
+        "nome": "Parque do Carmo",
+        "regiao": "Zona Leste",
+        "area": "1,5 milhão m²",
+        "avaliacao": 4.7,
+        "atividades": [
+            "Trilha",
+            "Piquenique",
+            "Observação"
+        ],
+        "descricao": "Maior parque da cidade, famoso pelas cerejeiras no inverno.",
+        "imagem": "https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=800&fit=crop"
+    },
+    {
+        "id": 4,
+        "nome": "Parque da Aclimação",
+        "regiao": "Centro",
+        "area": "112 mil m²",
+        "avaliacao": 4.6,
+        "atividades": [
+            "Caminhada",
+            "Lago",
+            "Parquinho"
+        ],
+        "descricao": "Parque tranquilo com lago e pista de caminhada no centro.",
+        "imagem": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&fit=crop"
+    },
+    {
+        "id": 5,
+        "nome": "Parque Burle Marx",
+        "regiao": "Zona Sul",
+        "area": "138 mil m²",
+        "avaliacao": 4.8,
+        "atividades": [
+            "Jardins",
+            "Caminhada",
+            "Eventos"
+        ],
+        "descricao": "Jardins projetados por Burle Marx, com lagos e trilhas.",
+        "imagem": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800&fit=crop"
+    },
+    {
+        "id": 6,
+        "nome": "Parque da Juventude",
+        "regiao": "Zona Norte",
+        "area": "240 mil m²",
+        "avaliacao": 4.7,
+        "atividades": [
+            "Skate",
+            "Biblioteca",
+            "Esporte"
+        ],
+        "descricao": "Antigo Carandiru transformado em parque com biblioteca e esportes.",
+        "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&fit=crop"
+    },
+    {
+        "id": 7,
+        "nome": "Parque Ecológico do Tietê",
+        "regiao": "Zona Leste",
+        "area": "14 milhões m²",
+        "avaliacao": 4.6,
+        "atividades": [
+            "Trilha",
+            "Bike",
+            "Educação"
+        ],
+        "descricao": "Grande área de preservação com trilhas e centro de educação ambiental.",
+        "imagem": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&fit=crop"
+    },
+    {
+        "id": 8,
+        "nome": "Parque Trianon",
+        "regiao": "Centro",
+        "area": "48 mil m²",
+        "avaliacao": 4.5,
+        "atividades": [
+            "Caminhada",
+            "Feira",
+            "Natureza"
+        ],
+        "descricao": "Mata Atlântica preservada no meio da Avenida Paulista.",
+        "imagem": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=800&fit=crop"
+    },
+    {
+        "id": 9,
+        "nome": "Parque do Povo",
+        "regiao": "Zona Oeste",
+        "area": "112 mil m²",
+        "avaliacao": 4.7,
+        "atividades": [
+            "Corrida",
+            "Pet",
+            "Piquenique"
+        ],
+        "descricao": "Parque moderno com gramado grande, ideal para pets e piquenique.",
+        "imagem": "https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 10,
+        "nome": "Parque da Independência",
+        "regiao": "Zona Sul",
+        "area": "184 mil m²",
+        "avaliacao": 4.8,
+        "atividades": [
+            "Museu",
+            "Jardins",
+            "História"
+        ],
+        "descricao": "Onde fica o Museu do Ipiranga e jardins históricos.",
+        "imagem": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800&fit=crop"
+    },
+    {
+        "id": 11,
+        "nome": "Parque Anhanguera",
+        "regiao": "Zona Norte",
+        "area": "9,5 milhões m²",
+        "avaliacao": 4.6,
+        "atividades": [
+            "Trilha",
+            "Camping",
+            "Natureza"
+        ],
+        "descricao": "Um dos maiores parques urbanos do mundo, com mata preservada.",
+        "imagem": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&fit=crop"
+    },
+    {
+        "id": 12,
+        "nome": "Parque Estadual da Cantareira",
+        "regiao": "Zona Norte",
+        "area": "7.916 hectares",
+        "avaliacao": 4.9,
+        "atividades": [
+            "Trilha",
+            "Cachoeira",
+            "Mirante"
+        ],
+        "descricao": "Serra da Cantareira com trilhas, mirantes e cachoeiras.",
+        "imagem": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&fit=crop"
+    },
+    {
+        "id": 13,
+        "nome": "Parque Jardim da Luz",
+        "regiao": "Centro",
+        "area": "113 mil m²",
+        "avaliacao": 4.4,
+        "atividades": [
+            "Caminhada",
+            "Cultura",
+            "Lago"
+        ],
+        "descricao": "Parque mais antigo da cidade, ao lado da Pinacoteca.",
+        "imagem": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&fit=crop"
+    },
+    {
+        "id": 14,
+        "nome": "Parque Linear do Córrego Grande",
+        "regiao": "Zona Sul",
+        "area": "45 mil m²",
+        "avaliacao": 4.5,
+        "atividades": [
+            "Caminhada",
+            "Bike",
+            "Parquinho"
+        ],
+        "descricao": "Parque linear ideal para caminhada e bike no bairro.",
+        "imagem": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&fit=crop"
+    },
+    {
+        "id": 15,
+        "nome": "Parque Chácara do Jockey",
+        "regiao": "Zona Oeste",
+        "area": "140 mil m²",
+        "avaliacao": 4.6,
+        "atividades": [
+            "Esporte",
+            "Eventos",
+            "Piquenique"
+        ],
+        "descricao": "Antigo Jockey Club com grande gramado e eventos culturais.",
+        "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&fit=crop"
+    }
+]

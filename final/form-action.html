@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado! | Viva São Paulo</title>
+    <meta name="description" content="Sua mensagem foi recebida pelo Viva São Paulo.">
+    <meta name="author" content="Victor Carrera">
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/base.css">
+    <script type="module">
+        const params = new URLSearchParams(window.location.search);
+        document.addEventListener("DOMContentLoaded", () => {
+            document.querySelector("#resultado").innerHTML = `
+      <p><strong>Nome:</strong> ${params.get("nome")}</p>
+      <p><strong>E-mail:</strong> ${params.get("email")}</p>
+      <p><strong>Parque favorito:</strong> ${params.get("parque")}</p>
+      <p><strong>Como conheceu:</strong> ${params.get("origem")}</p>
+      <p><strong>Mensagem:</strong> ${params.get("mensagem")}</p>
+      <p><strong>Newsletter:</strong> ${params.get("newsletter") || "não"}</p>
+    `;
+            document.querySelector("#year").textContent = new Date().getFullYear();
+            document.querySelector("#lastModified").textContent = document.lastModified;
+        });
+    </script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">🌳 Viva SP</a>
+        <button id="menu-btn" aria-label="Abrir menu">☰</button>
+        <nav id="main-nav">
+            <a href="index.html">Início</a>
+            <a href="parques.html">Parques</a>
+            <a href="contato.html">Contato</a>
+            <a href="attributions.html">Atribuições</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Obrigado pela sua mensagem! ✅</h1>
+        <p>Recebemos seus dados com sucesso:</p>
+        <div id="resultado"></div>
+        <a class="btn" href="index.html">Voltar para Início</a>
+    </main>
+    <footer>
+        <p>&copy; <span id="year"></span> Victor Carrera - Viva São Paulo | <a href="attributions.html">Atribuições</a>
+            | <a href="https://youtube.com/TU-LINK">Vídeo do Projeto</a></p>
+        <p>Última modificação: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>

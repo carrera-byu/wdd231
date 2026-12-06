@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar Parques | Viva SP</title>
+    <meta name="description" content="Explore os parques de São Paulo, filtre por região e salve seus favoritos.">
+    <link rel="stylesheet" href="styles/base.css">
+    <script type="module" src="scripts/parques.mjs"></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">🌳 Viva SP</div>
+        <button id="menu-btn" aria-label="Abrir menu">☰</button>
+        <nav id="main-nav">
+            <a href="index.html">Início</a>
+            <a href="parques.html" class="active">Parques</a>
+            <a href="contato.html">Contato</a>
+            <a href="attributions.html">Atribuições</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Explorar Parques</h1>
+
+        <div class="filtros">
+            <label for="filtro-regiao">Filtrar por região:</label>
+            <select id="filtro-regiao">
+                <option value="todas">Todas</option>
+                <option value="Centro">Centro</option>
+                <option value="Zona Norte">Zona Norte</option>
+                <option value="Zona Sul">Zona Sul</option>
+                <option value="Zona Leste">Zona Leste</option>
+                <option value="Zona Oeste">Zona Oeste</option>
+            </select>
+
+            <label>
+                <input type="checkbox" id="so-favoritos">
+                Mostrar só favoritos ❤️
+            </label>
+        </div>
+
+        <p id="contador"></p>
+
+        <div id="lista-parques" class="grid-parques"></div>
+
+        <dialog id="modal"></dialog>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Victor Carrera - Viva São Paulo | <a href="attributions.html">Atribuições</a> | <a
+                href="#">Vídeo de Demonstração</a></p>
+        <p>Última modificação: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>
