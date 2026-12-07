@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Obrigado! | Viva SÃ£o Paulo</title>
-    <meta name="description" content="Sua mensagem foi recebida pelo Viva SÃ£o Paulo.">
+    <title>Obrigado! | Viva São Paulo</title>
+    <meta name="description" content="Sua mensagem foi recebida pelo Viva São Paulo.">
     <meta name="author" content="Victor Carrera">
     <link rel="icon" href="images/favicon.svg">
     <link rel="stylesheet" href="styles/base.css">
@@ -18,7 +18,7 @@
       <p><strong>Parque favorito:</strong> ${params.get("parque")}</p>
       <p><strong>Como conheceu:</strong> ${params.get("origem")}</p>
       <p><strong>Mensagem:</strong> ${params.get("mensagem")}</p>
-      <p><strong>Newsletter:</strong> ${params.get("newsletter") || "nÃ£o"}</p>
+      <p><strong>Newsletter:</strong> ${params.get("newsletter") || "não"}</p>
     `;
             document.querySelector("#year").textContent = new Date().getFullYear();
             document.querySelector("#lastModified").textContent = document.lastModified;
@@ -28,25 +28,25 @@
 
 <body>
     <header>
-        <a href="index.html" class="logo">ðŸŒ³ Viva SP</a>
-        <button id="menu-btn" aria-label="Abrir menu">â˜°</button>
+        <a href="index.html" class="logo"> Viva SP</a>
+        <button id="menu-btn" aria-label="Abrir menu"></button>
         <nav id="main-nav">
-            <a href="index.html">InÃ­cio</a>
+            <a href="index.html">Início</a>
             <a href="parques.html">Parques</a>
             <a href="contato.html">Contato</a>
-            <a href="attributions.html">AtribuiÃ§Ãµes</a>
+            <a href="attributions.html">Atribuições</a>
         </nav>
     </header>
     <main>
-        <h1>Obrigado pela sua mensagem! âœ…</h1>
+        <h1>Obrigado pela sua mensagem! </h1>
         <p>Recebemos seus dados com sucesso:</p>
         <div id="resultado"></div>
-        <a class="btn" href="index.html">Voltar para InÃ­cio</a>
+        <a class="btn" href="index.html">Voltar para Início</a>
     </main>
     <footer>
-        <p>&copy; <span id="year"></span> Victor Carrera - Viva SÃ£o Paulo | <a href="attributions.html">AtribuiÃ§Ãµes</a>
-            | <a href="https://youtube.com/TU-LINK">VÃ­deo do Projeto</a></p>
-        <p>Ãšltima modificaÃ§Ã£o: <span id="lastModified"></span></p>
+        <p>&copy; <span id="year"></span> Victor Carrera - Viva São Paulo | <a href="attributions.html">Atribuições</a>
+            | <a href="https://youtube.com/TU-LINK">Vídeo do Projeto</a></p>
+        <p>ltima modificação: <span id="lastModified"></span></p>
     </footer>
 </body>
 
