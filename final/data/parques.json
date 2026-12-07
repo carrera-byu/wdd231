@@ -11,7 +11,7 @@
             "Museus"
         ],
         "descricao": "O parque mais famoso de São Paulo, com museus, lagos e áreas para esporte.",
-        "imagem": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&fit=crop"
+        "imagem": "images/ibirapuera.webp"
     },
     {
         "id": 2,
@@ -25,7 +25,7 @@
             "Piquenique"
         ],
         "descricao": "Grande área verde com ciclovia, quadras e espaço para piquenique.",
-        "imagem": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&fit=crop"
+        "imagem": "images/villa-lobos.webp"
     },
     {
         "id": 3,
@@ -39,7 +39,7 @@
             "Observação"
         ],
         "descricao": "Maior parque da cidade, famoso pelas cerejeiras no inverno.",
-        "imagem": "https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=800&fit=crop"
+        "imagem": "images/carmo.webp"
     },
     {
         "id": 4,
@@ -53,7 +53,7 @@
             "Parquinho"
         ],
         "descricao": "Parque tranquilo com lago e pista de caminhada no centro.",
-        "imagem": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&fit=crop"
+        "imagem": "images/aclimacao.webp"
     },
     {
         "id": 5,
@@ -67,7 +67,7 @@
             "Eventos"
         ],
         "descricao": "Jardins projetados por Burle Marx, com lagos e trilhas.",
-        "imagem": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800&fit=crop"
+        "imagem": "images/burle-marx.webp"
     },
     {
         "id": 6,
@@ -81,7 +81,7 @@
             "Esporte"
         ],
         "descricao": "Antigo Carandiru transformado em parque com biblioteca e esportes.",
-        "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&fit=crop"
+        "imagem": "images/juventude.webp"
     },
     {
         "id": 7,
@@ -95,7 +95,7 @@
             "Educação"
         ],
         "descricao": "Grande área de preservação com trilhas e centro de educação ambiental.",
-        "imagem": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&fit=crop"
+        "imagem": "images/tiete.webp"
     },
     {
         "id": 8,
@@ -109,7 +109,7 @@
             "Natureza"
         ],
         "descricao": "Mata Atlântica preservada no meio da Avenida Paulista.",
-        "imagem": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=800&fit=crop"
+        "imagem": "images/trianon.webp"
     },
     {
         "id": 9,
@@ -123,7 +123,7 @@
             "Piquenique"
         ],
         "descricao": "Parque moderno com gramado grande, ideal para pets e piquenique.",
-        "imagem": "https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800"
+        "imagem": "images/povo.webp"
     },
     {
         "id": 10,
@@ -137,7 +137,7 @@
             "História"
         ],
         "descricao": "Onde fica o Museu do Ipiranga e jardins históricos.",
-        "imagem": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800&fit=crop"
+        "imagem": "images/independencia.webp"
     },
     {
         "id": 11,
@@ -151,7 +151,7 @@
             "Natureza"
         ],
         "descricao": "Um dos maiores parques urbanos do mundo, com mata preservada.",
-        "imagem": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&fit=crop"
+        "imagem": "images/anhanguera.webp"
     },
     {
         "id": 12,
@@ -165,7 +165,7 @@
             "Mirante"
         ],
         "descricao": "Serra da Cantareira com trilhas, mirantes e cachoeiras.",
-        "imagem": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800&fit=crop"
+        "imagem": "images/cantareira.webp"
     },
     {
         "id": 13,
@@ -179,7 +179,7 @@
             "Lago"
         ],
         "descricao": "Parque mais antigo da cidade, ao lado da Pinacoteca.",
-        "imagem": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&fit=crop"
+        "imagem": "images/luz.webp"
     },
     {
         "id": 14,
@@ -193,7 +193,7 @@
             "Parquinho"
         ],
         "descricao": "Parque linear ideal para caminhada e bike no bairro.",
-        "imagem": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&fit=crop"
+        "imagem": "images/corrego-grande.webp"
     },
     {
         "id": 15,
@@ -207,6 +207,6 @@
             "Piquenique"
         ],
         "descricao": "Antigo Jockey Club com grande gramado e eventos culturais.",
-        "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&fit=crop"
+        "imagem": "images/chacara-jockey.webp"
     }
 ]

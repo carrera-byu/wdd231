@@ -6,13 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explorar Parques | Viva SP</title>
     <meta name="description" content="Explore os parques de São Paulo, filtre por região e salve seus favoritos.">
+    <meta name="author" content="Victor Jose Carrera Navarro">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Explorar Parques de São Paulo | Viva São Paulo">
+    <meta property="og:description"
+        content="Explore os parques de São Paulo, filtre por região e salve seus favoritos.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://carrera-byu.github.io/wdd231/final/images/hero-parque.webp">
+    <meta property="og:url" content="https://carrera-byu.github.io/wdd231/final/parques.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/main.js" defer></script>
     <script type="module" src="scripts/parques.mjs"></script>
 </head>
 
 <body>
     <header>
-        <div class="logo">🌳 Viva SP</div>
+        <a href="index.html" class="logo">🌳 Viva SP</a>
         <button id="menu-btn" aria-label="Abrir menu">☰</button>
         <nav id="main-nav">
             <a href="index.html">Início</a>
@@ -21,10 +34,8 @@
             <a href="attributions.html">Atribuições</a>
         </nav>
     </header>
-
     <main>
         <h1>Explorar Parques</h1>
-
         <div class="filtros">
             <label for="filtro-regiao">Filtrar por região:</label>
             <select id="filtro-regiao">
@@ -35,23 +46,19 @@
                 <option value="Zona Leste">Zona Leste</option>
                 <option value="Zona Oeste">Zona Oeste</option>
             </select>
-
             <label>
                 <input type="checkbox" id="so-favoritos">
                 Mostrar só favoritos ❤️
             </label>
         </div>
-
         <p id="contador"></p>
-
         <div id="lista-parques" class="grid-parques"></div>
-
         <dialog id="modal"></dialog>
     </main>
-
     <footer>
-        <p>© <span id="year"></span> Victor Carrera - Viva São Paulo | <a href="attributions.html">Atribuições</a> | <a
-                href="#">Vídeo de Demonstração</a></p>
+        <p>&copy; <span id="year"></span> Victor Carrera - Viva São Paulo | <a href="attributions.html">Atribuições</a>
+            | <a href="https://www.loom.com/share/6de28c8727bd43e0abcf6e6474ca36f3" target="_blank">Vídeo de
+                Demonstração</a></p>
         <p>Última modificação: <span id="lastModified"></span></p>
     </footer>
 </body>
